@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T23:05:43.068420+00:00",
+  "articles": [
+    {
+      "title": "The unreasonable effectiveness of ticketing systems for agents",
+      "url": "https://langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+      "published": "2026-12-06T22:21:00+00:00",
+      "excerpt": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+      "source": "LangChain",
+      "score": 6,
+      "topic": "Agent engineering",
+      "context": "Relevant to implementing agents; consult the original for capabilities and limitations."
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "published": "2026-12-05T23:57:34+00:00",
+      "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io...",
+      "source": "Simon Willison",
+      "score": 6,
+      "topic": "Agent engineering",
+      "context": "Relevant to implementing agents; consult the original for capabilities and limitations."
+    }
+  ],
+  "coverage": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "2 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 150,
+      "usable": 148
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/engineering",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "Article access failed: https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research: Cross-publisher or non-HTTPS redirect refused",
+        "35 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 100,
+      "usable": 65
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 10,
+      "usable": 10
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "notes": [
+        "65 entries skipped (missing metadata or outside first-party scope)",
+        "83 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 85,
+      "usable": 2
+    },
+    {
+      "name": "LangChain",
+      "url": "https://www.langchain.com/blog",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai/blog",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 30,
+      "usable": 30
+    }
+  ],
+  "rejected": {
+    "outside_window": 245,
+    "recently_picked": 6,
+    "irrelevant": 38,
+    "duplicate": 0
+  }
+}
