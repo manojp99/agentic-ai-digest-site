@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T08:37:17.239767+00:00",
+  "generated_at": "2026-12-13T06:46:59.393644+00:00",
   "articles": [
     {
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -73,12 +73,13 @@
       "name": "LangChain",
       "url": "https://www.langchain.com/blog",
       "notes": [
+        "Skipped (no title, publication date, or excerpt): https://langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
         "Skipped (no title, publication date, or excerpt): https://langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
         "Inspected 12 index links in publisher order"
       ],
       "status": "ok",
-      "articles": 11,
-      "usable": 11
+      "articles": 10,
+      "usable": 10
     },
     {
       "name": "LlamaIndex",
@@ -103,7 +104,7 @@
   ],
   "rejected": {
     "outside_window": 237,
-    "recently_picked": 6,
+    "recently_picked": 5,
     "irrelevant": 50,
     "duplicate": 0
   }
