@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T13:11:43.003857+00:00",
+  "articles": [
+    {
+      "title": "BackOfficeBench: Can AI Agents Run a Back Office?",
+      "url": "https://llamaindex.ai/blog/introducing-backofficebench",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "The most comprehensive benchmark to date for long-horizon, document-intensive back-office work.",
+      "source": "LlamaIndex",
+      "score": 16,
+      "topic": "AI agents",
+      "context": "Relevant to AI systems that take actions, including coding and computer-use workflows."
+    },
+    {
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published": "2026-12-14T18:00:00+00:00",
+      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "OpenAI",
+      "score": 10,
+      "topic": "AI agents",
+      "context": "Relevant to AI systems that take actions, including coding and computer-use workflows."
+    },
+    {
+      "title": "How we rebuilt LangSmith Chat into a persistent agent",
+      "url": "https://langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent",
+      "published": "2026-12-14T20:53:00+00:00",
+      "excerpt": "We rebuilt LangSmith Chat as a persistent agent. Here's how we handled ongoing work, identity, tool access, and evals, with patterns you can reuse.",
+      "source": "LangChain",
+      "score": 6,
+      "topic": "Agent engineering",
+      "context": "Relevant to implementing agents; consult the original for capabilities and limitations."
+    },
+    {
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published": "2026-12-14T00:00:00+00:00",
+      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "source": "OpenAI",
+      "score": 6,
+      "topic": "Agent engineering",
+      "context": "Relevant to implementing agents; consult the original for capabilities and limitations."
+    }
+  ],
+  "coverage": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "2 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 150,
+      "usable": 148
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/engineering",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "Article access failed: https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio: Cross-publisher or non-HTTPS redirect refused",
+        "Article access failed: https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images: Cross-publisher or non-HTTPS redirect refused",
+        "37 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 100,
+      "usable": 63
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 10,
+      "usable": 10
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "notes": [
+        "62 entries skipped (missing metadata or outside first-party scope)",
+        "82 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 88,
+      "usable": 6
+    },
+    {
+      "name": "LangChain",
+      "url": "https://www.langchain.com/blog",
+      "notes": [
+        "Skipped (no title, publication date, or excerpt): https://langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+        "Skipped (no title, publication date, or excerpt): https://langchain.com/blog/how-cogent-security-is-building-the-first-ai-native-cyber-defense-factory-with-langsmith",
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 10,
+      "usable": 10
+    },
+    {
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai/blog",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 30,
+      "usable": 30
+    }
+  ],
+  "rejected": {
+    "outside_window": 232,
+    "recently_picked": 6,
+    "irrelevant": 49,
+    "duplicate": 0
+  }
+}
