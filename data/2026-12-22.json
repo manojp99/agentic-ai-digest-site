@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T21:49:33.794705+00:00",
+  "articles": [
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+      "source": "Google DeepMind",
+      "score": 16,
+      "topic": "AI agents",
+      "context": "Relevant to AI systems that take actions, including coding and computer-use workflows."
+    }
+  ],
+  "coverage": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "2 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 150,
+      "usable": 148
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/engineering",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)",
+        "Article access failed: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1: Cross-publisher or non-HTTPS redirect refused",
+        "Article access failed: https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium: Cross-publisher or non-HTTPS redirect refused",
+        "43 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 100,
+      "usable": 57
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 10,
+      "usable": 10
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "notes": [
+        "38 entries skipped (missing metadata or outside first-party scope)",
+        "58 dated entries have no usable excerpt and cannot be selected"
+      ],
+      "status": "ok",
+      "articles": 62,
+      "usable": 4
+    },
+    {
+      "name": "LangChain",
+      "url": "https://www.langchain.com/blog",
+      "notes": [
+        "Skipped (no title, publication date, or excerpt): https://langchain.com/blog/evaluation-of-agentic-products-powered-by-langsmith-at-expedia-group",
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 11,
+      "usable": 11
+    },
+    {
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai/blog",
+      "notes": [
+        "Inspected 12 index links in publisher order"
+      ],
+      "status": "ok",
+      "articles": 12,
+      "usable": 12
+    },
+    {
+      "name": "Simon Willison",
+      "url": "https://simonwillison.net/atom/everything/",
+      "notes": [
+        "0 entries skipped (missing metadata or outside first-party scope)"
+      ],
+      "status": "ok",
+      "articles": 30,
+      "usable": 30
+    }
+  ],
+  "rejected": {
+    "outside_window": 227,
+    "recently_picked": 10,
+    "irrelevant": 46,
+    "duplicate": 0
+  }
+}
